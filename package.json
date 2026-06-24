@@ -1,0 +1,40 @@
+{
+  "name": "env-guard",
+  "version": "1.0.0",
+  "description": "Validate environment variables against .env.example at startup. Fail fast with all missing vars at once. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "env-guard": "./bin/env-guard.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test src/*.test.js"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "validation",
+    "dotenv",
+    "env-check",
+    "env-validate",
+    "env-example",
+    "missing-env",
+    "startup",
+    "fail-fast",
+    "cli",
+    "devtools",
+    "zero-dependencies",
+    "configuration"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/index.js"
+  ]
+}
